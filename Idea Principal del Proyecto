@@ -1,0 +1,11 @@
+# Yosh:
+Mi propuesta es crear un sitio web que funcione como una fuente de información para darle a entender a las personas como funciona
+o porque existe el calentamiento global, que la gente escriba en qué zona o lugar vive
+y la página le proporcione como combatir el calentamiento global ahí 
+
+# RECURSOS:
+-Flask
+-HTML
+-CSS
+-Sintesis de voz (para partes especificas del usuario como la info del calentamiento global en la zona del usuario)
+-Machine Learning
